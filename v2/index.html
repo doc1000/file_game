@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiny City Map Demo</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #111;
+      color: #fff;
+      font-family: monospace;
+      height: 100%;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 100vh;
+    }
+
+    canvas {
+      border: 2px solid #666;
+      background: #000;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+    }
+
+    .help {
+      max-width: 900px;
+      text-align: center;
+      color: #bbb;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game" width="1100" height="650"></canvas>
+
+  <div class="help">
+    Move: Arrow Keys / WASD |
+    Zoom In: Q or + |
+    Zoom Out: A or - |
+    Interact: E<br>
+    Far zoom = neighborhood view |
+    Mid zoom = buildings + labels |
+    Close zoom = finer block detail
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
